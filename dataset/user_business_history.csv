@@ -1,0 +1,5 @@
+user_id,business_id,opt_in,past_orders_count,past_reports
+usr_888,biz_001,false,0,1
+usr_888,biz_002,true,0,0
+usr_888,biz_003,true,14,0
+usr_888,biz_004,true,50,0

@@ -1,0 +1,6 @@
+group_id,user_id,role
+grp_404,usr_888,member
+grp_404,usr_305,admin
+grp_505,usr_888,admin
+grp_505,usr_201,member
+grp_606,usr_888,member

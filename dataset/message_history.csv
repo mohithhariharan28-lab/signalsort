@@ -1,0 +1,6 @@
+message_id,sender_id,receiver_id,message_type,text_snippet,timestamp
+msg_0901,biz_002,usr_888,promotion,Mega Weekend Discount! 50% Off Everything,2026-07-20T10:00:00Z
+msg_0902,biz_002,usr_888,promotion,Summer Sneak Peek - 30% Coupon Inside,2026-07-25T11:00:00Z
+msg_0903,usr_305,usr_888,personal,Please review the presentation slides,2026-07-28T14:30:00Z
+msg_0904,biz_003,usr_888,business_update,Package out for delivery today,2026-07-29T08:15:00Z
+msg_0905,usr_102,usr_888,personal,Call mom when you get a chance,2026-07-30T19:00:00Z

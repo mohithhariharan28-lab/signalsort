@@ -1,0 +1,9 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+msg_1001,mute,scam,Unverified sender requesting urgent payment with high report count (87 total reports). Safety override triggered.,0.98,none
+msg_1002,digest,personal,Receiver is currently in Quiet Hours (22:00-07:00). Message bundled for morning digest.,0.89,none
+msg_1003,notify,personal,Direct @mention targeted at user in muted group "Product Strategy Team".,0.94,msg_0903
+msg_1004,notify,personal,Voice note received from contact Sarah Morgan.,0.95,msg_0905
+msg_1005,mute,promotion,User has consistently ignored or dismissed past promotional messages from this business.,0.93,msg_0901;msg_0902
+msg_1006,notify,business_update,Real-time delivery status update for active customer order.,0.91,msg_0904
+msg_1007,mute,forward,Chain message forwarded 25 times with generic promotional or viral text.,0.92,none
+msg_1008,notify,urgent,One-time authentication code for immediate account login.,0.98,none

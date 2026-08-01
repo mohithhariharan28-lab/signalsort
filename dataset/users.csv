@@ -1,0 +1,6 @@
+user_id,name,phone,quiet_hours_start,quiet_hours_end,timezone,quiet_hours_active
+usr_888,Alex Morgan,+15550192834,22:00,07:00,America/New_York,true
+usr_102,Sarah Morgan,+15550192835,23:00,06:00,America/New_York,false
+usr_201,David Chen,+15550192836,22:00,07:00,America/New_York,true
+usr_305,Marcus Vance,+15550192837,22:00,07:00,America/New_York,false
+usr_701,Viral Forwarder,+15550192838,00:00,00:00,America/New_York,false

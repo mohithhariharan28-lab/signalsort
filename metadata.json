@@ -1,0 +1,6 @@
+{
+  "name": "SignalSort",
+  "description": "AI notification router and decision engine for WhatsApp-like messaging platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+message_id,receiver_id,receiver_reaction
+msg_0901,usr_888,dismissed
+msg_0902,usr_888,muted
+msg_0903,usr_888,replied
+msg_0904,usr_888,opened
+msg_0905,usr_888,opened

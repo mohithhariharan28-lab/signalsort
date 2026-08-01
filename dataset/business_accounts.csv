@@ -1,0 +1,5 @@
+business_id,name,domain,verification_status,account_age_days,report_count_total
+biz_001,FastPay Security,pay-verify-bank.com,suspicious,3,87
+biz_002,TrendyApparel,trendyapparel.com,verified,450,2
+biz_003,LogiTrack Express,logitrack.com,official_verified,890,0
+biz_004,AuthSecure OTP,authsecure.net,verified,1200,0

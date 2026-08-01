@@ -1,0 +1,9 @@
+message_id,timestamp,sender_id,text,attachment_type,attachment_path,group_id,receiver_id,contains_mention,forwarded_count
+msg_1001,2026-08-01T10:15:00Z,biz_001,URGENT: Your account access is suspended. Pay $49 fee immediately at http://pay-verify-bank.com/secure,image,dataset/media/images/scam_poster.jpg,,usr_888,false,15
+msg_1002,2026-08-01T02:30:00Z,usr_201,Hey! Are we still meeting for morning coffee tomorrow?,none,,,usr_888,false,0
+msg_1003,2026-08-01T11:00:00Z,usr_305,@Alex can you send the Q3 project review deck before the noon sync?,none,,grp_404,usr_888,true,0
+msg_1004,2026-08-01T14:20:00Z,usr_102,Hey Alex! Just checking if you arrived safely at the station.,audio,dataset/media/audio/voicenote_family.mp3,,usr_888,false,0
+msg_1005,2026-08-01T16:00:00Z,biz_002,Flash Sale! Get 70% off all summer apparel. Use code SUMMER70 today!,image,dataset/media/images/promo_banner.jpg,,usr_888,false,0
+msg_1006,2026-08-01T17:10:00Z,biz_003,Your order #ORD-99124 has been dispatched! Track delivery live here.,none,,,usr_888,false,0
+msg_1007,2026-08-01T09:00:00Z,usr_701,Forwarded as received: NASA confirmed moon alignment brings 10 years of good luck! Send to 20 friends now!,none,,,usr_888,false,25
+msg_1008,2026-08-01T12:00:00Z,biz_004,Your one-time login OTP verification code is 849201. Valid for 5 minutes.,none,,,usr_888,false,0

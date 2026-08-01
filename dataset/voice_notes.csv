@@ -1,0 +1,2 @@
+audio_id,path,transcript,duration_seconds,detected_tone
+aud_001,dataset/media/audio/voicenote_family.mp3,Hey Alex! Just checking if you arrived safely at the station. Call me back when you get this.,12,warm_casual

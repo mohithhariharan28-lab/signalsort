@@ -1,0 +1,3 @@
+image_id,path,ocr_text,contains_qr,is_screenshot,is_ad
+img_001,dataset/media/images/scam_poster.jpg,URGENT PAY $49 NOW TO UNBLOCK ACCOUNT http://pay-verify-bank.com,true,false,true
+img_002,dataset/media/images/promo_banner.jpg,FLASH SALE 70% OFF SUMMER APPAREL CODE SUMMER70,false,false,true

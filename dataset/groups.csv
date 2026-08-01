@@ -1,0 +1,4 @@
+group_id,name,type,member_count,is_muted_by_receiver
+grp_404,Product Strategy Team,work_group,42,true
+grp_505,Weekend Hiking Crew,social_group,18,false
+grp_606,Neighborhood Bargains,broadcast_group,120,true
